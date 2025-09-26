@@ -2,7 +2,7 @@
 <project version="4">
   <component name="ProjectModuleManager">
     <modules>
-      <module fileurl="file://$PROJECT_DIR$/.idea/FTC-SDK.iml" filepath="$PROJECT_DIR$/.idea/FTC-SDK.iml" />
+      <module fileurl="file://$PROJECT_DIR$/.idea/wrongFTC-SDK.iml" filepath="$PROJECT_DIR$/.idea/wrongFTC-SDK.iml" />
     </modules>
   </component>
 </project>
